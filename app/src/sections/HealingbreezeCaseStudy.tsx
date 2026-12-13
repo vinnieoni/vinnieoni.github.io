@@ -226,6 +226,45 @@ export function HealingbreezeCaseStudy() {
         </div>
       </section>
 
+      <section aria-labelledby="china-market-projects" className="py-24 lg:py-32 bg-portfolio-bg">
+        <div className="section-padding">
+          <div className="container-wide">
+            <h2 id="china-market-projects" className="text-display text-portfolio-black leading-[1.1] mb-12">
+              중국 시장 프로젝트
+            </h2>
+            <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-px bg-portfolio-light-grey border border-portfolio-light-grey">
+              <article className="bg-white p-6 lg:p-8">
+                <h3 className="text-body-large font-semibold text-portfolio-black mb-3">
+                  Genabelle 중국 시장 진단
+                </h3>
+                <p className="text-body text-portfolio-dark-grey leading-relaxed">
+                  경쟁 브랜드, 채널별 가격, 고객 구매 경로를 분석하고 중국 시장 90일 실행안 수립에 참여했습니다.
+                  팀이 실행안을 전달한 뒤 중국 현지 파트너가 이를 바탕으로 실행을 맡았습니다.
+                </p>
+              </article>
+              <article className="bg-white p-6 lg:p-8">
+                <h3 className="text-body-large font-semibold text-portfolio-black mb-3">
+                  GU Clinic × ATEEZ 굿즈 캠페인
+                </h3>
+                <p className="text-body text-portfolio-dark-grey leading-relaxed">
+                  중국 타깃 인플루언서 섭외와 촬영 일정 조율을 담당했습니다.
+                  캠페인은 2026년 10월 19일 시작됐고, 중국 타깃 콘텐츠는 샤오홍슈와 더우인 등에 발행됐습니다.
+                </p>
+              </article>
+              <article className="bg-white p-6 lg:p-8">
+                <h3 className="text-body-large font-semibold text-portfolio-black mb-3">
+                  ULTLINE 중국 인플루언서 협업
+                </h3>
+                <p className="text-body text-portfolio-dark-grey leading-relaxed">
+                  현지 파트너와 함께 중국 크리에이터의 협업 및 방문 일정을 조율했고, 2026년 11월 19일 방문이 이루어졌습니다.
+                  협업 당시 해당 크리에이터의 채널 규모는 샤오홍슈 483만 명, 더우인 213만 명이었습니다.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 01 BUSINESS CONTEXT & CHALLENGE */}
       <section className="py-24 lg:py-32 bg-white">
         <div className="section-padding">
@@ -378,8 +417,8 @@ export function HealingbreezeCaseStudy() {
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
               <div>
                 <p className="text-body-large text-portfolio-dark-grey leading-relaxed mb-12">
-                  기존 팔로워 기반이 없는 신규 Douyin 계정에서 시작해 계정 세팅, 초기 콘텐츠 테스트, 운영
-                  구조 및 Audience Building을 직접 진행했습니다.
+                  GU 더우인 인증 계정의 초기 콘텐츠를 기획하고 운영했습니다. 2026년 6월 8일부터 7월 6일까지
+                  팔로워가 6명에서 2,181명으로 늘었습니다. 이 기간에는 인플루언서 공동 제작 콘텐츠도 발행됐습니다.
                 </p>
 
                 {/* Visual Flow */}
@@ -399,15 +438,15 @@ export function HealingbreezeCaseStudy() {
                 {/* GU Main Douyin Account Performance */}
                 <div className="mt-12 bg-portfolio-black text-white p-8 lg:p-10">
                   <span className="text-caption text-portfolio-grey tracking-[0.2em] block mb-8">
-                    GU MAIN DOUYIN ACCOUNT — 현재 확인된 성과
+                    GU 더우인 인증 계정 · 2026.07.06 기준
                   </span>
                   <div className="flex flex-wrap gap-12">
                     <div>
-                      <p className="text-5xl lg:text-6xl font-bold tracking-tight mb-2">2,145</p>
+                      <p className="text-5xl lg:text-6xl font-bold tracking-tight mb-2">2,181</p>
                       <p className="text-caption text-portfolio-grey tracking-[0.2em]">FOLLOWERS</p>
                     </div>
                     <div>
-                      <p className="text-5xl lg:text-6xl font-bold tracking-tight mb-2">22K+</p>
+                      <p className="text-5xl lg:text-6xl font-bold tracking-tight mb-2">약 2만</p>
                       <p className="text-caption text-portfolio-grey tracking-[0.2em]">LIKES</p>
                     </div>
                   </div>
@@ -425,7 +464,7 @@ export function HealingbreezeCaseStudy() {
                     />
                   </div>
                   <p className="text-caption text-portfolio-grey tracking-[0.15em] mt-4 text-center">
-                    GU MAIN DOUYIN ACCOUNT
+                    GU 더우인 인증 계정 운영 화면
                   </p>
                 </div>
               </div>
