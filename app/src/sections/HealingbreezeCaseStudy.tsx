@@ -1,26 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowDown, ExternalLink, MessagesSquare, Handshake, ClipboardList, ChartNoAxesColumn } from 'lucide-react';
-
-const geoStages = [
-  {
-    icon: Handshake,
-    title: '현지 파트너 발굴',
-    description: '중국 GEO 전문 업체를 직접 발굴하고, 지역별 타깃 설정과 콘텐츠 발행 범위를 검토했습니다.',
-    status: '완료',
-  },
-  {
-    icon: ClipboardList,
-    title: '키워드·질문 설계',
-    description: '핵심 키워드에서 지역과 고객 고민을 반영한 실제 질문으로 확장하는 방식을 검토했습니다.',
-    status: '검토 완료',
-  },
-  {
-    icon: ChartNoAxesColumn,
-    title: '기준선 측정 및 추적',
-    description: '같은 질문으로 실행 전후 답변을 비교해 브랜드 언급, 추천 맥락, 인용 출처를 기록할 계획입니다.',
-    status: '예정',
-  },
-];
+import { ArrowLeft, ArrowDown, ExternalLink } from 'lucide-react';
 
 const challenges = [
   {
@@ -173,20 +152,12 @@ export function HealingbreezeCaseStudy() {
               <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" />
               <span>프로젝트로 돌아가기</span>
             </button>
-            <div className="flex flex-wrap justify-end gap-x-4 gap-y-1">
-              <a href="#gu-results" onClick={(event) => {
-                event.preventDefault();
-                document.getElementById('gu-results')?.scrollIntoView();
-              }} className="text-sm font-semibold text-portfolio-black hover:underline">
-                채널 운영 성과
-              </a>
-              <a href="#gu-geo" onClick={(event) => {
-                event.preventDefault();
-                document.getElementById('gu-geo')?.scrollIntoView();
-              }} className="text-sm font-semibold text-portfolio-black hover:underline">
-                중국 AI 검색
-              </a>
-            </div>
+            <a href="#gu-results" onClick={(event) => {
+              event.preventDefault();
+              document.getElementById('gu-results')?.scrollIntoView();
+            }} className="text-sm font-semibold text-portfolio-black hover:underline">
+              채널 운영 성과
+            </a>
           </nav>
         </div>
       </header>
@@ -331,51 +302,6 @@ export function HealingbreezeCaseStudy() {
               <p className="mb-5 text-sm text-slate-600">재생 목표 7,500회 대비 17.2% 초과</p>
               <EvidenceImage src="/gu-evidence/douyin-promotion.jpg" alt="Dou+ 주문의 재생 8,793회와 목표 7,500회가 표시된 화면." caption="9월 16일 중화권 회의 캡처" />
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="gu-geo" aria-labelledby="gu-geo-title" className="scroll-mt-28 bg-[#101b24] py-16 text-white lg:py-24">
-        <div className="section-padding">
-          <div className="container-wide">
-            <header className="mb-8 flex flex-wrap items-start justify-between gap-5">
-              <div>
-                <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#9ce8d5]">GU · Generative Engine Optimization</p>
-                <h2 id="gu-geo-title" className="text-3xl font-semibold tracking-tight sm:text-5xl">중국 AI 검색 최적화</h2>
-                <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200">
-                  중국 AI 검색에서 GU가 어떤 질문에 어떤 맥락으로 언급되는지 살펴보는 프로젝트입니다.
-                  중국 GEO 담당으로 현지 파트너 발굴과 초기 실행 범위 검토를 맡았습니다.
-                </p>
-              </div>
-              <span className="rounded-full bg-[#9ce8d5] px-4 py-2 text-sm font-bold text-[#101b24]">추진 결정 · 착수 준비</span>
-            </header>
-
-            <div className="mb-6 grid items-center gap-5 border border-white/15 bg-white/[0.06] p-5 sm:p-7 lg:grid-cols-[1fr_1.6fr]">
-              <div className="flex items-center gap-4">
-                <MessagesSquare size={30} className="shrink-0 text-[#9ce8d5]" aria-hidden="true" />
-                <div>
-                  <p className="text-sm text-slate-300">검토 대상 AI 검색 서비스</p>
-                  <p className="mt-1 text-2xl font-semibold">Doubao <span lang="zh-CN">豆包</span></p>
-                </div>
-              </div>
-              <div className="border-l-2 border-[#9ce8d5] pl-4">
-                <p className="mb-2 text-xs font-semibold text-[#9ce8d5]">측정에 사용할 질문 예시</p>
-                <p lang="zh-CN" className="text-lg font-medium">去首尔做皮肤管理，怎么选适合中国游客的机构？</p>
-              </div>
-            </div>
-
-            <ol aria-label="중국 GEO 프로젝트 진행 단계" className="grid grid-cols-1 md:grid-cols-3">
-              {geoStages.map(({ icon: Icon, title, description, status }) => (
-                <li key={title} className="border border-white/15 p-5 sm:p-7">
-                  <div className="mb-5 flex items-center justify-between gap-3">
-                    <Icon size={22} className="text-[#9ce8d5]" aria-hidden="true" />
-                    <span className="text-xs font-semibold text-slate-300">{status}</span>
-                  </div>
-                  <h3 className="mb-2 text-lg font-semibold">{title}</h3>
-                  <p className="text-sm leading-relaxed text-slate-200">{description}</p>
-                </li>
-              ))}
-            </ol>
           </div>
         </div>
       </section>
